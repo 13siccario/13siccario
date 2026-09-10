@@ -49,11 +49,6 @@ with a focus on understanding both the **engineering and mathematical foundation
 
 > AI-powered applications, developer tools, financial systems, automation workflows, and anything that turns an interesting idea into something people can actually use.
 
-### Philosophy
-
-
-I believe the best way to learn engineering is to **build real systems**, understand why they work, and keep pushing them further.
-
 ---
 
 ### Let's connect
