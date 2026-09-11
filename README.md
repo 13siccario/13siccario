@@ -22,16 +22,16 @@ Languages
 Python • C++ • JavaScript • TypeScript • Java
 
 Frontend
-React • Next.js • Vue • Svelte
+React • Next.js 
 
 Backend
-FastAPI • Django • Spring • GraphQL
+FastAPI • Django • GraphQL
 
 AI
 LLMs • RAG • Agentic AI • LangChain • AI Agents
 
 Databases & Infrastructure
-PostgreSQL • SQLite • Redis • Docker • GCP
+PostgreSQL • SQLite • Docker 
 
 Web3
 Solana • Blockchain • Smart Contracts
