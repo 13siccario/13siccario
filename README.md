@@ -1,58 +1,17 @@
-# Hi, I'm Mann
+# Mann Shah — GitHub Profile Asset
 
-**Computer Engineer • AI & Software Engineering • Finance**
+This package contains a six-month Strata Core-style profile graphic (June–November 2026).
 
-I'm a 21-year-old Computer Engineer interested in building software that sits at the intersection of **technology, artificial intelligence, and finance**.
+## Add to your profile
 
-I enjoy taking an idea from **concept → architecture → implementation → working product**, while continuously learning how systems work under the hood.
+Copy `assets/strata-core.svg` into your profile repository, then add this snippet to your existing `README.md`:
 
-### What I'm into
+```html
+<p align="center">
+  <img src="./assets/strata-core.svg"
+       width="100%"
+       alt="Mann's six-month engineering timeline" />
+</p>
+```
 
-* Artificial Intelligence & Machine Learning
-* Agentic AI & LLM Applications
-* Backend & Full-Stack Engineering
-* Financial Technology & Quantitative Finance
-* Web3 & Blockchain
-* Developer Tools & Automation
-
-### Tech I work with
-
-
-Languages
-Python • C++ • JavaScript • TypeScript • Java
-
-Frontend
-React • Next.js 
-
-Backend
-FastAPI • Django • GraphQL
-
-AI
-LLMs • RAG • Agentic AI • LangChain • AI Agents
-
-Databases & Infrastructure
-PostgreSQL • SQLite • Docker 
-
-Web3
-Solana • Blockchain • Smart Contracts
-
-
-### Currently learning
-
-I'm currently going deeper into:
-
-**AI Engineering → Agentic Systems → Financial Systems → Quantitative Finance**
-
-with a focus on understanding both the **engineering and mathematical foundations** behind these fields.
-
-### Things I like building
-
-> AI-powered applications, developer tools, financial systems, automation workflows, and anything that turns an interesting idea into something people can actually use.
-
----
-
-### Let's connect
-
-I'm always interested in **AI, software engineering, fintech, quantitative finance, and interesting technical problems**.
-
-**Build something worth understanding.**
+The month labels and geological layers are included. Commit counts are placeholders (`— commits`); update them with your actual monthly totals if desired.

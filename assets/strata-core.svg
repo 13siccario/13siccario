@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="790" viewBox="0 0 1000 790" role="img" aria-labelledby="title desc">
+<title id="title">Mann — six months of building</title>
+<desc id="desc">A geological core sample representing six months of engineering activity, from June to November 2026. Replace the commit placeholders with your real monthly totals.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#17130f"/><stop offset="1" stop-color="#090d12"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/>
+  </linearGradient>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="8" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0" result="mono"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 .22"/></feComponentTransfer>
+  </filter>
+  <clipPath id="core">
+    <rect x="78" y="150" width="644" height="528" rx="5"/>
+  </clipPath>
+</defs>
+<rect width="1000" height="790" rx="18" fill="url(#bg)"/>
+<text x="72" y="66" fill="#e9dfd2" font-family="monospace" font-size="17" letter-spacing="4">FIELD NOTES / ENGINEERING LOG</text>
+<text x="72" y="119" fill="#f3e9dc" font-family="Georgia,serif" font-size="43">Mann Shah</text>
+<text x="74" y="143" fill="#a99b8a" font-family="monospace" font-size="12" letter-spacing="2">SIX MONTHS OF BUILDING · JUN — NOV 2026</text>
+<g clip-path="url(#core)">
+<path d="M 78 150 C 155 141.0 205 160 278 152 S 405 142 478 153 S 610 159 722 148 L 722 236 C 635 246 580 230 500 239 S 340 247 270 237 S 145 246 78 238 Z" fill="#d97745" opacity="0.96"/><path d="M 78 238 C 155 230.5 205 248 278 240 S 405 230 478 241 S 610 247 722 236 L 722 324 C 635 334 580 318 500 327 S 340 335 270 325 S 145 334 78 326 Z" fill="#c68b52" opacity="0.96"/><path d="M 78 326 C 155 320.0 205 336 278 328 S 405 318 478 329 S 610 335 722 324 L 722 412 C 635 422 580 406 500 415 S 340 423 270 413 S 145 422 78 414 Z" fill="#a88b62" opacity="0.96"/><path d="M 78 414 C 155 409.5 205 424 278 416 S 405 406 478 417 S 610 423 722 412 L 722 500 C 635 510 580 494 500 503 S 340 511 270 501 S 145 510 78 502 Z" fill="#78816a" opacity="0.96"/><path d="M 78 502 C 155 499.0 205 512 278 504 S 405 494 478 505 S 610 511 722 500 L 722 588 C 635 598 580 582 500 591 S 340 599 270 589 S 145 598 78 590 Z" fill="#596f70" opacity="0.96"/><path d="M 78 590 C 155 588.5 205 600 278 592 S 405 582 478 593 S 610 599 722 588 L 722 676 C 635 686 580 670 500 679 S 340 687 270 677 S 145 686 78 678 Z" fill="#514d68" opacity="0.96"/>
+<rect x="78" y="150" width="644" height="528" fill="url(#shine)"/>
+<rect x="78" y="150" width="644" height="528" filter="url(#grain)" opacity=".38"/>
+</g>
+<rect x="78" y="150" width="644" height="528" rx="5" fill="none" stroke="#d6c5ae" stroke-opacity=".35"/>
+<!-- depth scale -->
+<line x1="54" y1="150" x2="54" y2="678" stroke="#8d7e6e" stroke-opacity=".7"/>
+<line x1="48" y1="150" x2="60" y2="150" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="194" x2="60" y2="194" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="238" x2="60" y2="238" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="282" x2="60" y2="282" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="326" x2="60" y2="326" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="370" x2="60" y2="370" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="414" x2="60" y2="414" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="458" x2="60" y2="458" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="502" x2="60" y2="502" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="546" x2="60" y2="546" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="590" x2="60" y2="590" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="634" x2="60" y2="634" stroke="#b6a28e" stroke-opacity=".7"/><line x1="48" y1="678" x2="60" y2="678" stroke="#b6a28e" stroke-opacity=".7"/>
+<text x="36" y="145" fill="#a99b8a" font-family="monospace" font-size="10" text-anchor="end">0</text>
+<text x="36" y="684" fill="#a99b8a" font-family="monospace" font-size="10" text-anchor="end">6M</text>
+<!-- labels -->
+<path d="M 720 194 L 748 194" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="189" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">NOV 2026</text><text x="765" y="209" fill="#b69d83" font-family="monospace" font-size="11">— commits</text><path d="M 720 282 L 748 282" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="277" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">OCT 2026</text><text x="765" y="297" fill="#b69d83" font-family="monospace" font-size="11">— commits</text><path d="M 720 370 L 748 370" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="365" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">SEP 2026</text><text x="765" y="385" fill="#b69d83" font-family="monospace" font-size="11">— commits</text><path d="M 720 458 L 748 458" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="453" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">AUG 2026</text><text x="765" y="473" fill="#b69d83" font-family="monospace" font-size="11">— commits</text><path d="M 720 546 L 748 546" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="541" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">JUL 2026</text><text x="765" y="561" fill="#b69d83" font-family="monospace" font-size="11">— commits</text><path d="M 720 634 L 748 634" stroke="#b7a48f" stroke-opacity=".6"/><text x="765" y="629" fill="#eee2d3" font-family="monospace" font-size="14" letter-spacing="1">JUN 2026</text><text x="765" y="649" fill="#b69d83" font-family="monospace" font-size="11">— commits</text>
+<text x="78" y="724" fill="#d5c4b1" font-family="Georgia,serif" font-size="19">Ideas became systems. Systems became things people can use.</text>
+<text x="78" y="754" fill="#817568" font-family="monospace" font-size="11" letter-spacing="1.5">AI / SOFTWARE / FINANCIAL SYSTEMS</text>
+<text x="922" y="754" fill="#817568" font-family="monospace" font-size="10" text-anchor="end">STRATA 001—006</text>
+</svg>
